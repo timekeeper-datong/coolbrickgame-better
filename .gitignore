@@ -1,0 +1,56 @@
+﻿# Build directories
+build/
+cmake-build-*/
+Debug/
+Release/
+x64/
+x86/
+bin/
+obj/
+
+# IDE specific
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Compiler generated
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.dylib
+*.stackdump
+
+# Dev-C++ specific
+*.dev
+
+# Code::Blocks
+*.depend
+*.layout
+
+# Visual Studio
+*.vcxproj*
+*.sln
+*.vcxproj.user
+*.vcxproj.filters
+
+# Data files
+*.txt
+*.log
+*.dat
+
+# OS generated
+.DS_Store
+Thumbs.db
+desktop.ini
+.BIN/
+System Volume Information/
+
+# JSON config
+config.json
+leaderboard.txt
